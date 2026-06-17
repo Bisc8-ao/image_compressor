@@ -1,0 +1,26 @@
+{
+  "name": "image_compressor",
+  "version": "1.0.0",
+  "description": "Bisc8 Image Compressor",
+  "main": "index.js",
+  "scripts": {
+    "opt": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bisc8-ao/image_compressor.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Bisc8-ao/image_compressor/issues"
+  },
+  "homepage": "https://github.com/Bisc8-ao/image_compressor#readme",
+  "dependencies": {
+    "commander": "^15.0.0",
+    "sharp": "^0.35.1"
+  }
+}
